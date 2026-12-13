@@ -1,0 +1,23 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tableau temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# Python / Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# IDE and Editor Files
+.vscode/
+.idea/
+
+# Temporary files
+*.temp
+*.swp
+*~
